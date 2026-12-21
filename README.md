@@ -48,6 +48,7 @@ Currently gaining industry experience as a Machine Learning Intern at **Turkish 
 *   **ALES/3 2025**: Ranked **20th out of 137k+** candidates nationwide (98/100 Quantitative Score)[cite: 1].
 *   **YKS 2023**: Ranked **1,334th out of 3M+** in the national university entrance exam[cite: 1].
 *   **ITU Academic Standing**: Ranked **1st of 64** in the AI & Data Engineering department (GPA: 3.93/4.00)[cite: 1].
+*   **The ICPC SEERC 2026**: High Honors
 
 ---
 

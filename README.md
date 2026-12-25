@@ -1,21 +1,28 @@
 # Hi there, I'm Kıvanç Atasoy 👋
 
-I am a third-year **Artificial Intelligence & Data Engineering** undergraduate at **Istanbul Technical University**. I focus on the mathematical and statistical foundations of AI[cite: 1], translating theoretical concepts into highly efficient Python and C++ software[cite: 1]. 
+I'm a third-year **Artificial Intelligence & Data Engineering** undergraduate at **Istanbul Technical University (ITU)**.
 
-Currently gaining industry experience as a Machine Learning Intern at **Turkish Airlines Technology**[cite: 1] and preparing for a long-term path in algorithmic optimization and quantitative research.
+My interests lie at the intersection of computer vision, machine learning, mathematical optimization, and algorithms. I particularly enjoy understanding the mathematical foundations behind computational methods and translating them into efficient implementations.
+
+I'm currently an **Undergraduate Researcher** working on computer vision and vision-language models. Previously, I worked as an **AI Intern at Turkish Technology**, focusing on AI-assisted airline pricing and dynamic offer systems.
 
 ---
 
-### 🔭 What I’m Working On
-- **Aviation AI @ Turkish Technology**: Contributing to Generative/Agentic AI initiatives, real-time pricing/dynamic bundling systems, and cargo-capacity forecasting models[cite: 1].
-- **Competitive Programming**: Actively participating in advanced algorithmic training (inzva Algorithm Camp alumni)[cite: 1] and solving data structure puzzles.
+### 🔭 What I'm Working On
 
-### 🌱 What I’m Learning & Exploring
-- Advanced statistical computing, natural language processing, and computer vision[cite: 1].
-- Quantitative finance prerequisites, time-series forecasting, and mathematical optimization models.
+- **Computer Vision Research** — Exploring representation learning, vision-language models, and the geometry of learned representations.
+- **Competitive Programming** — Participating in algorithmic programming contests, including ICPC, and solving problems involving advanced data structures and algorithms.
+- **Algorithms Education @ inzva** — Volunteering as an algorithms instructor and problem setter, teaching algorithmic concepts and designing competitive programming problems.
 
-### ⚡ Fun Fact & Hobbies
-- When I'm not optimizing algorithms or debugging regressions, you can find me playing **chess**, smashing a **table tennis** ball, or out for a **swim**.
+### 🌱 What I'm Exploring
+
+- Representation learning and multimodal machine learning.
+- Mathematical optimization, probability, and statistical learning.
+- Quantitative finance and time-series modeling.
+
+### ⚡ Beyond Academics
+
+I enjoy playing chess, table tennis, and billiards, solving logic puzzles, and occasionally spending considerably more time on a programming problem than I intended.
 
 ---
 
@@ -23,36 +30,44 @@ Currently gaining industry experience as a Machine Learning Intern at **Turkish 
 
 | Category | Technologies / Concepts |
 | :--- | :--- |
-| **Languages** | Python, C++, HTML, CSS, JavaScript[cite: 1] |
-| **ML & Data Science** | NumPy, pandas, scikit-learn, PyTorch, TensorFlow, Matplotlib[cite: 1] |
-| **Tools & Workflows** | Git, Jupyter, Unix/Linux CLI[cite: 1] |
-| **Core Concepts** | OOP, Data Structures & Algorithms, Optimization, Statistical Modeling[cite: 1] |
+| **Languages** | Python, C++, SQL, JavaScript |
+| **Machine Learning** | PyTorch, TensorFlow, scikit-learn |
+| **Scientific Computing** | NumPy, pandas, SciPy, Matplotlib |
+| **Tools & Environments** | Git, Linux, Jupyter, PostgreSQL |
+| **Core Concepts** | Data Structures & Algorithms, Graph Theory, Mathematical Optimization, Statistical Modeling, OOP |
 
 ---
 
-### 🚀 Highlighted Projects
+### 🚀 Selected Projects
 
-*   **[JPX Stock Return Prediction](https://github.com/KivancAtasoy/)**
-    *   Reframed daily-return forecasting into a regression-to-ranking formulation[cite: 1].
-    *   Engineered 19 multi-source features and implemented a weekly walk-forward backtest to successfully counter market regime-shifts[cite: 1].
-*   **[Optimal EV Charging Station Allocator](https://github.com/KivancAtasoy/)**
-    *   Modeled Istanbul using a 172-cell H3 hexagonal grid combined with a spatial gravity model over OpenStreetMap[cite: 1].
-    *   Implemented Projected Gradient Descent and Genetic Algorithms from scratch to optimize demand-vs-cost distribution[cite: 1].
-*   **[Spectral Clustering from Scratch](https://github.com/KivancAtasoy/)**
-    *   Graph-theoretic unnormalized spectral clustering applied to the ITU road network, outperforming standard K-Means in modularity[cite: 1].
+#### JPX Stock Return Prediction
+
+- Formulated daily stock return prediction as a regression-to-ranking problem.
+- Engineered 19 features from multiple data sources and implemented a weekly walk-forward backtesting framework to evaluate performance across changing market conditions.
+
+#### Optimal EV Charging Station Allocator
+
+- Modeled Istanbul using a 172-cell H3 hexagonal grid and a spatial gravity model based on OpenStreetMap data.
+- Implemented Projected Gradient Descent and Genetic Algorithms from scratch to optimize charging station placement under demand and cost constraints.
+
+#### Spectral Clustering from Scratch
+
+- Implemented unnormalized spectral clustering using graph Laplacians and eigendecomposition.
+- Applied the algorithm to the ITU road network and achieved higher modularity than standard K-Means clustering.
 
 ---
 
 ### 🏆 Achievements
 
-*   **ALES/3 2025**: Ranked **20th out of 137k+** candidates nationwide (98/100 Quantitative Score)[cite: 1].
-*   **YKS 2023**: Ranked **1,334th out of 3M+** in the national university entrance exam[cite: 1].
-*   **ITU Academic Standing**: Ranked **1st of 64** in the AI & Data Engineering department (GPA: 3.93/4.00)[cite: 1].
-*   **The ICPC SEERC 2026**: High Honors
+- **ITU Academic Standing** — Ranked **1st out of 64** in the Department of Artificial Intelligence & Data Engineering (GPA: **3.93/4.00**).
+- **ICPC SEERC 2026** — **High Honors**, ranked **31st out of 117 teams** at the Southeastern Europe Regional Contest.
+- **ALES/3 2025** — Ranked **20th out of 137,000+** candidates nationwide with a quantitative score of **98/100**.
+- **YKS 2023** — Ranked **1,334th out of 3,000,000+** candidates in Türkiye's national university entrance examination.
 
 ---
 
 ### 📫 Connect with Me
 
-- 💼 **LinkedIn**: [linkedin.com/in/kivancatasoy](https://linkedin.com/in/kivancatasoy) *(Linkini buraya ekleyebilirsin)*[cite: 1]
-- 📧 **Email**: kivancatasoyy@gmail.com[cite: 1]
+- **LinkedIn** — [Kıvanç Atasoy](https://www.linkedin.com/in/kivancatasoy)
+- **Codeforces** — [tal10](https://codeforces.com/profile/tal10)
+- **Email** — [kivancatasoyy@gmail.com](mailto:kivancatasoyy@gmail.com)

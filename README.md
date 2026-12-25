@@ -61,6 +61,7 @@ I enjoy playing chess, table tennis, and billiards, solving logic puzzles, and o
 
 - **ITU Academic Standing** — Ranked **1st out of 64** in the Department of Artificial Intelligence & Data Engineering (GPA: **3.93/4.00**).
 - **ICPC SEERC 2026** — **High Honors**, ranked **31st out of 117 teams** at the Southeastern Europe Regional Contest.
+- **ICPC Türkiye Finals 2026** — Ranked **6th out of 77 teams**.
 - **ALES/3 2025** — Ranked **20th out of 137,000+** candidates nationwide with a quantitative score of **98/100**.
 - **YKS 2023** — Ranked **1,334th out of 3,000,000+** candidates in Türkiye's national university entrance examination.
 
